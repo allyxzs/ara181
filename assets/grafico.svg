@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 460" role="img" aria-label="Luz ideal por planta">
+<rect width="820" height="460" fill="#0b0f1a"/>
+<text x="40" y="52" font-family="sans-serif" font-size="26" font-weight="700" fill="#f8fafc">ARA 181 · luz ideal por planta (h/dia)</text>
+<text x="40" y="120" font-family="sans-serif" font-size="19" fill="#cbd5e1">alface</text>
+<rect x="190" y="96" width="480" height="34" rx="17" fill="#1e263a"/>
+<rect x="382" y="96" width="96" height="34" rx="17" fill="#a3e635"/>
+<text x="688" y="121" font-family="sans-serif" font-size="21" font-weight="700" fill="#bef264">4–6 h</text>
+<text x="40" y="186" font-family="sans-serif" font-size="19" fill="#cbd5e1">manjericao</text>
+<rect x="190" y="162" width="480" height="34" rx="17" fill="#1e263a"/>
+<rect x="430" y="162" width="96" height="34" rx="17" fill="#a3e635"/>
+<text x="688" y="187" font-family="sans-serif" font-size="21" font-weight="700" fill="#bef264">5–7 h</text>
+<text x="40" y="252" font-family="sans-serif" font-size="19" fill="#cbd5e1">samambaia</text>
+<rect x="190" y="228" width="480" height="34" rx="17" fill="#1e263a"/>
+<rect x="286" y="228" width="96" height="34" rx="17" fill="#a3e635"/>
+<text x="688" y="253" font-family="sans-serif" font-size="21" font-weight="700" fill="#bef264">2–4 h</text>
+<text x="40" y="318" font-family="sans-serif" font-size="19" fill="#cbd5e1">suculenta</text>
+<rect x="190" y="294" width="480" height="34" rx="17" fill="#1e263a"/>
+<rect x="382" y="294" width="96" height="34" rx="17" fill="#a3e635"/>
+<text x="688" y="319" font-family="sans-serif" font-size="21" font-weight="700" fill="#bef264">4–6 h</text>
+<text x="40" y="384" font-family="sans-serif" font-size="19" fill="#cbd5e1">tomate</text>
+<rect x="190" y="360" width="480" height="34" rx="17" fill="#1e263a"/>
+<rect x="478" y="360" width="96" height="34" rx="17" fill="#a3e635"/>
+<text x="688" y="385" font-family="sans-serif" font-size="21" font-weight="700" fill="#bef264">6–8 h</text>
+<text x="40" y="438" font-family="sans-serif" font-size="15" fill="#64748b">guia local e determinístico · 127.0.0.1:1810</text>
+</svg>
